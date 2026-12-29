@@ -7,6 +7,7 @@ category: "Research Integrity"
 discipline: "Interdisciplinary"
 status: "live"
 url: "https://agi.alignment.id/p/psych-literature-audit/"
+repo: "https://github.com/AIignment/psych-literature-audit"
 tags:
   - agihome/program
   - agihome/discipline/interdisciplinary
